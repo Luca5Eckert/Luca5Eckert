@@ -1,8 +1,8 @@
 # Lucas Eckert
 
-**Backend Software Developer · Java & Spring Boot · Distributed Systems**
+**Software Engineer · Java & Spring Boot · Distributed Systems & Platform Engineering**
 
-I build backend services with **Java, Spring Boot and PostgreSQL**, focusing on how applications share data, enforce access rules and communicate across service boundaries.
+I build software systems with **Java, Spring Boot and PostgreSQL**, focusing on distributed architectures and shared platform capabilities. I work from understanding the problem and designing domain boundaries to delivery, verification and evolution, balancing reliability, complexity and user needs.
 
 [Portfolio & writing](https://lucas-eckert.vercel.app) · [LinkedIn](https://www.linkedin.com/in/lucas-ismael-eckert) · [Email](mailto:lucasismaeleckert@gmail.com)
 
@@ -19,7 +19,7 @@ Separately, I built an **observability platform**: a Kubernetes/OpenTelemetry pi
 ### [VellumHub](https://github.com/Luca5Eckert/VellumHub)
 **Event-driven reading and recommendation platform**
 
-I develop a platform where reading activity and preferences feed personalized recommendations. Kafka-fed local read models let recommendation queries work independently of upstream services, a behavior exercised in controlled integration tests. Transactional Outbox and idempotent consumers address publication and redelivery in selected flows; asynchronous projections introduce eventual consistency. Architecture fitness functions and distributed tests check the boundaries and failure behavior behind these decisions.
+I develop a social reading product where reading activity and preferences feed personalized recommendations. Kafka-fed local read models let recommendation queries work independently of upstream services, a behavior exercised in controlled integration tests. Transactional Outbox and idempotent consumers address publication and redelivery in selected flows; asynchronous projections introduce eventual consistency. Architecture fitness functions and distributed tests check the boundaries and failure behavior behind these decisions.
 
 ### [Kairos](https://github.com/Luca5Eckert/Kairos)
 **Hybrid knowledge retrieval backend**
@@ -28,7 +28,7 @@ I develop a Java backend that retrieves knowledge using both semantic similarity
 
 ## How I work
 
-I turn requirements into specifications and acceptance criteria, and review architectural trade-offs before implementation. I use Orca to orchestrate coding agents in Git worktrees, with versioned context and human review. CI quality gates provide feedback on changes; I remain responsible for reviewing the evidence and accepting the result.
+I start with the problem and the people using the system, turn requirements into specifications and acceptance criteria, and review architectural trade-offs before implementation. I use Orca to orchestrate coding agents in Git worktrees, with versioned context and human review. CI quality gates provide feedback on changes; I remain responsible for reviewing the evidence and accepting the result.
 
 Explore the project repositories for architecture and tests, or the [portfolio](https://lucas-eckert.vercel.app) for longer case studies and technical articles.
 
