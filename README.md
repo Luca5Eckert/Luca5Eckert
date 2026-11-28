@@ -1,8 +1,8 @@
 # Lucas Eckert
 
-**Software Engineer · Java & Spring Boot · Distributed Systems & Platform Engineering**
+**Software Engineer · Backend · Java & Spring Boot · Distributed Systems**
 
-I build software systems with **Java, Spring Boot and PostgreSQL**, focusing on distributed architectures and shared platform capabilities. I work from understanding the problem and designing domain boundaries to delivery, verification and evolution, balancing reliability, complexity and user needs.
+I build software systems with **Java, Spring Boot and PostgreSQL**, specializing in backend and distributed systems, with experience building shared platform capabilities. I work from understanding the problem and designing domain boundaries to delivery, verification and evolution, balancing reliability, complexity and user needs.
 
 [Portfolio & writing](https://lucas-eckert.vercel.app) · [LinkedIn](https://www.linkedin.com/in/lucas-ismael-eckert) · [Email](mailto:lucasismaeleckert@gmail.com)
 
