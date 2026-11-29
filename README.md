@@ -2,7 +2,7 @@
 
 **Software Engineer · Backend · Java & Spring Boot · Distributed Systems**
 
-I build software systems with **Java, Spring Boot and PostgreSQL**, specializing in backend and distributed systems, with experience building shared platform capabilities. I work from understanding the problem and designing domain boundaries to delivery, verification and evolution, balancing reliability, complexity and user needs.
+I build **Java, Spring Boot and PostgreSQL** backend systems that connect applications and data. My work spans distributed systems, shared identity platforms and observability, from understanding the problem to delivery and verification.
 
 [Portfolio & writing](https://lucas-eckert.vercel.app) · [LinkedIn](https://www.linkedin.com/in/lucas-ismael-eckert) · [Email](mailto:lucasismaeleckert@gmail.com)
 
@@ -19,12 +19,12 @@ Separately, I built an **observability platform**: a Kubernetes/OpenTelemetry pi
 ### [VellumHub](https://github.com/Luca5Eckert/VellumHub)
 **Event-driven reading and recommendation platform**
 
-I develop a social reading product where reading activity and preferences feed personalized recommendations. Kafka-fed local read models let recommendation queries work independently of upstream services, a behavior exercised in controlled integration tests. Transactional Outbox and idempotent consumers address publication and redelivery in selected flows; asynchronous projections introduce eventual consistency. Architecture fitness functions and distributed tests check the boundaries and failure behavior behind these decisions.
+VellumHub explores how a reading product can use reading activity and preferences to recommend books without making every read depend on upstream services. Kafka-fed local projections preserve read autonomy in controlled tests; transactional Outbox and idempotent consumers address delivery in selected flows. The repository explains the consistency trade-offs and distributed verification.
 
 ### [Kairos](https://github.com/Luca5Eckert/Kairos)
 **Hybrid knowledge retrieval backend**
 
-I develop a Java backend that retrieves knowledge using both semantic similarity and relationships between concepts. PostgreSQL/pgvector and Neo4j graph propagation support the two retrieval paths, compared through reproducible offline evaluation of ranking quality and query cost. Embeddings run locally inside the JVM with ONNX Runtime.
+Kairos investigates when relationships between concepts improve retrieval beyond vector similarity. Its Java backend combines PostgreSQL/pgvector, Neo4j graph propagation and local ONNX embeddings; reproducible offline evaluations compare ranking quality and query cost.
 
 ## How I work
 
