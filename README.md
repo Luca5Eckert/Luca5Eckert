@@ -1,42 +1,37 @@
 # Lucas Eckert
 
-**Software Engineer · Backend · Java & Spring Boot · Distributed Systems**
+**Backend Software Engineer · Java & Spring Boot · Distributed Systems · Platform Engineering**
 
-I build **Java, Spring Boot and PostgreSQL** backend systems that connect applications and data. My work spans distributed systems, shared identity platforms and observability, from understanding the problem to delivery and verification.
+I build backend systems with Java, Spring Boot and PostgreSQL. My work focuses on shared services, reliable integrations and the tools engineers use to understand production behavior.
 
 [Portfolio & writing](https://lucas-eckert.vercel.app) · [LinkedIn](https://www.linkedin.com/in/lucas-ismael-eckert) · [Email](mailto:lucasismaeleckert@gmail.com)
 
-## Engineering work
+## Platforms at WEG
 
-### Shared identity and access
+**[Identity and access](https://lucas-eckert.vercel.app/en/experience#identity-platform-case)** — I led the design and delivery of a shared identity platform with nearly one million records in its initial load. A compatibility layer let me migrate authentication and authorization for all legacy consumers while preserving existing APIs.
 
-At **WEG**, I led the design and production delivery of a shared identity and access platform built with **Java, Spring Boot and PostgreSQL**. Its initial load covered nearly one million records. I migrated authentication and authorization for all applications using the legacy service, preserving their existing APIs through a compatibility layer.
+**[Observability](https://lucas-eckert.vercel.app/en/experience#reliability-case)** — I built the platform from scratch, from telemetry standards and OpenTelemetry collection on Kubernetes to storage in Loki, Prometheus and Tempo. My Go backend and investigation console correlate logs, metrics and traces across **six production services**.
 
-### Observability infrastructure and platform
-
-Our applications lacked shared telemetry standards and a central way to collect and store signals. I designed and built the **observability platform from scratch**, starting with instrumentation conventions and trace context propagation.
-
-I deployed the OpenTelemetry Collector on **Kubernetes** and configured storage and retention for logs in Loki, metrics in Prometheus and traces in Tempo. I built the **Go backend and investigation console** that bring all three signals together across **six production services**.
-
-During the identity migration, I used the dependency map to verify traffic, latency and errors between services. Consolidating Prometheus reads in Go reduced the operations view from **21 to 9 queries per request** in a benchmark covering 63 operations.
-
-[Read the engineering case studies](https://lucas-eckert.vercel.app/en/experience)
+I used the dependency map to verify traffic during the identity migration. [See how I tested the cutover](https://lucas-eckert.vercel.app/en/experience#identity-migration-case).
 
 ## Selected projects
 
-### [VellumHub](https://github.com/Luca5Eckert/VellumHub)
-**Event-driven reading and recommendation platform**
+### [VellumHub](https://github.com/Luca5Eckert/VellumHub) · Event-driven recommendations
 
-VellumHub explores how a reading product can use reading activity and preferences to recommend books without making every read depend on upstream services. Kafka-fed local projections preserve read autonomy in controlled tests; transactional Outbox and idempotent consumers address delivery in selected flows. The repository explains the consistency trade-offs and distributed verification.
+How can readers get recommendations when upstream services are unavailable? I built Kafka-fed read models so the recommendation service can serve requests from its own data. In a controlled outage test, **30 of 30 authenticated reads succeeded** with three upstream services stopped.
 
-### [Kairos](https://github.com/Luca5Eckert/Kairos)
-**Hybrid knowledge retrieval backend**
+The interesting trade-off is freshness. The project explores how transactional outboxes, idempotent consumers and local projections affect delivery and read availability.
 
-Kairos investigates when relationships between concepts improve retrieval beyond vector similarity. Its Java backend combines PostgreSQL/pgvector, Neo4j graph propagation and local ONNX embeddings; reproducible offline evaluations compare ranking quality and query cost.
+[Explore the system design](https://lucas-eckert.vercel.app/en/projects/vellumhub)
 
-## How I work
+### [Kairos](https://github.com/Luca5Eckert/Kairos) · Hybrid knowledge retrieval
 
-I start with the problem and the people using the system, turn requirements into specifications and acceptance criteria, and review architectural trade-offs before implementation. I use Orca to orchestrate coding agents in Git worktrees, with versioned context and human review. CI quality gates provide feedback on changes; I remain responsible for reviewing the evidence and accepting the result.
+When does graph traversal improve vector search enough to justify the extra work? I built a Java retrieval pipeline combining local ONNX embeddings, PostgreSQL with pgvector and graph propagation in Neo4j.
 
-Explore the project repositories for architecture and tests, or the [portfolio](https://lucas-eckert.vercel.app) for longer case studies and technical articles.
+I compare retrieval strategies offline, looking at both ranking quality and query latency. The evaluation makes the cost of each extra retrieval stage visible.
 
+[Explore the retrieval experiments](https://lucas-eckert.vercel.app/en/projects/kairos)
+
+## Engineering practice
+
+I use PostgreSQL integration tests, ArchUnit rules and mutation testing to check backend changes. I also work with coding agents in isolated Git worktrees and review the implementation and test results before accepting changes.
