@@ -8,11 +8,15 @@ I build **Java, Spring Boot and PostgreSQL** backend systems that connect applic
 
 ## Engineering work
 
-At **WEG**, I helped architect and deliver a shared **Java/Spring identity and authorization platform to production** with PostgreSQL, a web frontend and Kubernetes. Its initial data load populated 51 tables with nearly one million records. I own a staged transition of legacy identity and organizational capabilities to shared contracts; migration across all consumers and interfaces is **still in progress**.
+At **WEG**, I led the design and production delivery of a shared identity and access platform built with **Java, Spring Boot and PostgreSQL**. Its initial load covered nearly one million records. I migrated authentication and authorization for all applications using the legacy service, preserving their existing APIs through a compatibility layer.
 
-I also created and evolved backend CI/CD validation with PostgreSQL integration tests, ArchUnit architecture rules, static analysis and minimum coverage gates, turning design constraints into repeatable checks.
+I built an **observability platform** on Kubernetes with OpenTelemetry and a Go backend. It correlates metrics, logs and traces across **six production services**. During the IAM migration, I used its dependency map to verify live traffic between the legacy service and the new platform.
 
-Separately, I built an **observability platform**: a Kubernetes/OpenTelemetry pipeline deployed in staging for a Java/Spring pilot, plus a Go backend and investigation interface that bring logs, metrics and traces together for service-level diagnosis.
+I also consolidated Prometheus reads in Go. In a benchmark covering 63 operations, the console’s operations view went from **21 to 9 queries per request** while preserving results for shared fields.
+
+I use PostgreSQL integration tests, ArchUnit rules and mutation testing to catch regressions in backend contracts and architecture.
+
+[Read the engineering case studies](https://lucas-eckert.vercel.app/en/experience)
 
 ## Selected projects
 
