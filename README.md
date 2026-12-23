@@ -8,13 +8,17 @@ I build **Java, Spring Boot and PostgreSQL** backend systems that connect applic
 
 ## Engineering work
 
+### Shared identity and access
+
 At **WEG**, I led the design and production delivery of a shared identity and access platform built with **Java, Spring Boot and PostgreSQL**. Its initial load covered nearly one million records. I migrated authentication and authorization for all applications using the legacy service, preserving their existing APIs through a compatibility layer.
 
-I built an **observability platform** on Kubernetes with OpenTelemetry and a Go backend. It correlates metrics, logs and traces across **six production services**. During the IAM migration, I used its dependency map to verify live traffic between the legacy service and the new platform.
+### Observability infrastructure and platform
 
-I also consolidated Prometheus reads in Go. In a benchmark covering 63 operations, the console’s operations view went from **21 to 9 queries per request** while preserving results for shared fields.
+Our applications lacked shared telemetry standards and a central way to collect and store signals. I designed and built the **observability platform from scratch**, starting with instrumentation conventions and trace context propagation.
 
-I use PostgreSQL integration tests, ArchUnit rules and mutation testing to catch regressions in backend contracts and architecture.
+I deployed the OpenTelemetry Collector on **Kubernetes** and configured storage and retention for logs in Loki, metrics in Prometheus and traces in Tempo. I built the **Go backend and investigation console** that bring all three signals together across **six production services**.
+
+During the identity migration, I used the dependency map to verify traffic, latency and errors between services. Consolidating Prometheus reads in Go reduced the operations view from **21 to 9 queries per request** in a benchmark covering 63 operations.
 
 [Read the engineering case studies](https://lucas-eckert.vercel.app/en/experience)
 
