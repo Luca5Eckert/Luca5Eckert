@@ -17,7 +17,7 @@ I build the backend platforms other applications run on.
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/platforms-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/platforms-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/platforms-dark.svg">
-  <img src="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/platforms-light.svg" alt="New applications enter the identity platform directly, and legacy ones through a facade. The platform handles identity, access and organization. Logs, metrics and traces go through a central collector to the observability platform, which covers six production services and has a dedicated front end." width="100%">
+  <img src="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/platforms-light.svg" alt="Applications enter the identity and access platform, and its logs, metrics and traces flow into the observability platform." width="100%">
 </picture>
 
 - **[Identity and access platform](https://lucas-eckert.vercel.app/en/experience#identity-platform-case).** I led its design and delivery, with nearly **one million records** in the initial load. A compatibility layer moved every legacy consumer over while preserving the existing APIs.
