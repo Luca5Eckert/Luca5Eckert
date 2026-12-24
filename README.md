@@ -1,37 +1,61 @@
 # Lucas Eckert
 
-**Backend Software Engineer · Java & Spring Boot · Distributed Systems · Platform Engineering**
+**Backend Software Engineer · Java and Spring Boot · Distributed Systems · Platform Engineering**
 
-I build backend systems with Java, Spring Boot and PostgreSQL. My work focuses on shared services, reliable integrations and the tools engineers use to understand production behavior.
+I build the backend platforms other applications run on.
 
-[Portfolio & writing](https://lucas-eckert.vercel.app) · [LinkedIn](https://www.linkedin.com/in/lucas-ismael-eckert) · [Email](mailto:lucasismaeleckert@gmail.com)
+[Portfolio](https://lucas-eckert.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/lucas-ismael-eckert) · [Email](mailto:lucasismaeleckert@gmail.com)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/convergence-dark.svg">
+  <img src="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/convergence-light.svg" alt="" width="100%">
+</picture>
 
 ## Platforms at WEG
 
-**[Identity and access](https://lucas-eckert.vercel.app/en/experience#identity-platform-case)** — I led the design and delivery of a shared identity platform with nearly one million records in its initial load. A compatibility layer let me migrate authentication and authorization for all legacy consumers while preserving existing APIs.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/platforms-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/platforms-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/platforms-dark.svg">
+  <img src="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/platforms-light.svg" alt="New applications enter the identity platform directly, and legacy ones through a facade. The platform handles identity, access and organization. Logs, metrics and traces go through a central collector to the observability platform, which covers six production services and has a dedicated front end." width="100%">
+</picture>
 
-**[Observability](https://lucas-eckert.vercel.app/en/experience#reliability-case)** — I built the platform from scratch, from telemetry standards and OpenTelemetry collection on Kubernetes to storage in Loki, Prometheus and Tempo. My Go backend and investigation console correlate logs, metrics and traces across **six production services**.
+- **[Identity and access platform](https://lucas-eckert.vercel.app/en/experience#identity-platform-case).** I led its design and delivery, with nearly **one million records** in the initial load. A compatibility layer moved every legacy consumer over while preserving the existing APIs.
+- **[Observability platform](https://lucas-eckert.vercel.app/en/experience#reliability-case).** I built it from scratch: OpenTelemetry collection on Kubernetes, a Go backend and a dedicated front end with its own design system. It brings together logs, metrics and traces from **six production services**.
+- **[The two working together](https://lucas-eckert.vercel.app/en/experience#identity-migration-case).** I used the observability platform's dependency map to verify traffic during the identity migration.
 
-I used the dependency map to verify traffic during the identity migration. [See how I tested the cutover](https://lucas-eckert.vercel.app/en/experience#identity-migration-case).
+## Projects
 
-## Selected projects
+### [VellumHub](https://github.com/Luca5Eckert/VellumHub)
 
-### [VellumHub](https://github.com/Luca5Eckert/VellumHub) · Event-driven recommendations
+Book recommendations that keep working when other services stop.
 
-How can readers get recommendations when upstream services are unavailable? I built Kafka-fed read models so the recommendation service can serve requests from its own data. In a controlled outage test, **30 of 30 authenticated reads succeeded** with three upstream services stopped.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/vellumhub-dark.svg">
+  <img src="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/vellumhub-light.svg" alt="Three services are down, and recommendations still leave from the local copy." width="100%">
+</picture>
 
-The interesting trade-off is freshness. The project explores how transactional outboxes, idempotent consumers and local projections affect delivery and read availability.
+- **Problem:** if every recommendation asks three services for data, a single outage is enough to stop them.
+- **Decision:** Kafka events keep a local copy, using transactional outboxes and idempotent consumers. The trade-off is data that can be slightly behind.
+- **Result:** **30 of 30 authenticated reads succeeded** in a controlled test with three upstream services stopped.
 
-[Explore the system design](https://lucas-eckert.vercel.app/en/projects/vellumhub)
+[See the system design](https://lucas-eckert.vercel.app/en/projects/vellumhub)
 
-### [Kairos](https://github.com/Luca5Eckert/Kairos) · Hybrid knowledge retrieval
+### [Kairos](https://github.com/Luca5Eckert/Kairos)
 
-When does graph traversal improve vector search enough to justify the extra work? I built a Java retrieval pipeline combining local ONNX embeddings, PostgreSQL with pgvector and graph propagation in Neo4j.
+A search engine that uses the links between texts to rank better evidence.
 
-I compare retrieval strategies offline, looking at both ranking quality and query latency. The evaluation makes the cost of each extra retrieval stage visible.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/kairos-dark.svg">
+  <img src="https://raw.githubusercontent.com/Luca5Eckert/Luca5Eckert/main/assets/kairos-light.svg" alt="A path through a graph lifts three pieces of evidence to the top of the ranking." width="100%">
+</picture>
 
-[Explore the retrieval experiments](https://lucas-eckert.vercel.app/en/projects/kairos)
+- **Problem:** the text most similar to a question is not always the one that connects the answer.
+- **Decision:** ONNX embeddings inside the JVM and pgvector find candidates, then Neo4j spreads relevance through the graph.
+- **Result:** ranking quality on multi-hop questions (nDCG@10) rose from **0.65 to 0.96** in an offline evaluation. The cost is p95 latency, from 24 to 479 ms.
 
-## Engineering practice
+[See the experiments](https://lucas-eckert.vercel.app/en/projects/kairos)
 
-I use PostgreSQL integration tests, ArchUnit rules and mutation testing to check backend changes. I also work with coding agents in isolated Git worktrees and review the implementation and test results before accepting changes.
+## How I check my work
+
+PostgreSQL integration tests, ArchUnit rules and mutation testing. When I work with coding agents, each one gets an isolated Git worktree, and I review the code and the test results before accepting a change.

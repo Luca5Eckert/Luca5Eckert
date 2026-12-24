@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 148" width="846" height="148" role="img" fill="none"><title>Three services are down. Recommendations still leave from the local copy.</title>
+<rect x="2" y="14" width="44" height="28" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M2 23.3H46M2 32.6H46" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M46 28H150" stroke="#e6edf3" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M163 21L177 35M177 21L163 35" stroke="#e6edf3" stroke-width="2"/>
+<path d="M190 28H214C290 28 290 74 356 74" stroke="#e6edf3" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect x="2" y="60" width="44" height="28" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M2 69.3H46M2 78.6H46" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M46 74H150" stroke="#e6edf3" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M163 67L177 81M177 67L163 81" stroke="#e6edf3" stroke-width="2"/>
+<path d="M190 74H214C290 74 290 74 356 74" stroke="#e6edf3" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect x="2" y="106" width="44" height="28" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M2 115.3H46M2 124.6H46" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M46 120H150" stroke="#e6edf3" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M163 113L177 127M177 113L163 127" stroke="#e6edf3" stroke-width="2"/>
+<path d="M190 120H214C290 120 290 74 356 74" stroke="#e6edf3" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M356 40A18 18 0 0 1 392 40V108A18 18 0 0 1 356 108Z" stroke="#e6edf3" stroke-width="1.5"/>
+<circle cx="374" cy="42.0" r="4" stroke="#e6edf3" stroke-width="1.5" fill="#e6edf3"/>
+<circle cx="374" cy="63.3" r="4" stroke="#e6edf3" stroke-width="1.5"/>
+<circle cx="374" cy="84.6" r="4" stroke="#e6edf3" stroke-width="1.5" fill="#e6edf3"/>
+<circle cx="374" cy="105.9" r="4" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M392 74H500" stroke="#e6edf3" stroke-width="1.5"/>
+<rect x="500" y="38" width="64" height="72" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M500 50.0H564" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M500 62.0H564" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M500 74.0H564" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M500 86.0H564" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M500 98.0H564" stroke="#e6edf3" stroke-width="1.5"/>
+<path d="M564 74H838" stroke="#6b95ff" stroke-width="8"/>
+<circle cx="836" cy="74" r="9" stroke="#6b95ff" stroke-width="1.5" fill="#6b95ff"/>
+</svg>
